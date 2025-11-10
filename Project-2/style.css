@@ -1,0 +1,296 @@
+/* ============================
+   ESTILOS GENERALES
+============================ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Poppins", Arial, sans-serif;
+    background-color: #fff;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Contenedor general */
+.contenedor {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 2rem 0;
+}
+
+/* Títulos */
+h1, h2, h3 {
+    text-align: center;
+    color: #000000;
+    letter-spacing: 1px;
+}
+
+/* Enlaces generales */
+a {
+    text-decoration: none;
+    color: #5B247A;
+    transition: all 0.3s ease;
+}
+a:hover {
+    color: #0056b3;
+}
+
+/* ============================
+   HEADER Y NAVEGACIÓN
+============================ */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #ffffff;
+    padding: 1rem 2rem;
+    border-bottom: 3px solid #0e0f0f;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo-svg {
+    width: 60px;
+    height: 60px;
+}
+
+.menu a {
+    margin: 0 1rem;
+    font-weight: 600;
+    font-size: 1rem;
+}
+.menu a:hover {
+    border-bottom: 2px solid #5B247A;
+    padding-bottom: 4px;
+}
+
+/* ============================
+   SECCIÓN 1 - BIENVENIDA
+============================ */
+.section-1 {
+    background: linear-gradient(90deg,#5B247A,#1BCEDF);
+    color: white;
+    text-align: center;
+    padding: 5rem 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+.section-1 hr {
+    width: 80px;
+    margin: 1rem auto;
+    border: 2px solid white;
+    border-radius: 10px;
+}
+.section-1 p {
+    max-width: 800px;
+    margin: auto;
+    font-size: 1.1rem;
+}
+
+/* ============================
+   SECCIÓN 2 - DESTINOS
+============================ */
+.section-2 h2 {
+    margin-bottom: 1.5rem;
+}
+
+.s2-tarjetas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 2rem;
+}
+
+.s2-contenido {
+    background-color: #fff;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.s2-contenido:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.contenido-img img {
+    width: 100%;
+    height: auto;
+    filter: brightness(95%);
+    transition: filter 0.3s ease;
+}
+.contenido-img img:hover {
+    filter: brightness(110%);
+}
+figcaption {
+    text-align: center;
+    font-style: italic;
+    background-color: #5B247A;
+    color: white;
+    padding: 0.5rem;
+}
+
+.contenido-texto {
+    padding: 1.5rem;
+    text-align: center;
+}
+.contenido-texto h2 {
+    color: #5B247A;
+    margin-bottom: 1rem;
+}
+.contenido-texto a {
+    display: inline-block;
+    background-color: #1BCEDF;
+    color: white;
+    padding: 0.6rem 1.2rem;
+    border-radius: 25px;
+    margin-top: 1rem;
+    transition: background-color 0.3s ease;
+}
+.contenido-texto a:hover {
+    background-color: #1BCEDF;
+}
+
+/* ============================
+   SECCIÓN 3 - SERVICIOS (MAP)
+============================ */
+.mapa-servicios {
+    text-align: center;
+}
+.mapa-servicios img {
+    max-width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+#map-message {
+    margin-top: 1rem;
+    font-weight: bold;
+    color: #1BCEDF;
+}
+
+/* ============================
+   SECCIÓN 4 - TABLA
+============================ */
+.tabla-responsive {
+    overflow-x: auto;
+}
+.styled-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 1rem;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+.styled-table thead {
+    background-color: #1BCEDF;
+    color: white;
+}
+.styled-table th, .styled-table td {
+    padding: 1rem;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+.styled-table tr:hover {
+    background-color: #f1f8ff;
+}
+
+/* ============================
+   SECCIÓN 5 - CONTACTO
+============================ */
+.contact-form {
+    max-width: 700px;
+    margin: 2rem auto;
+    background-color: #fff;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+.form-group {
+    margin-bottom: 1.5rem;
+}
+label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+}
+input, select, textarea {
+    width: 100%;
+    padding: 0.8rem;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 1rem;
+}
+input:focus, select:focus, textarea:focus {
+    border-color: #1BCEDF;
+    outline: none;
+    box-shadow: 0 0 5px rgba(0,123,255,0.3);
+}
+.checkbox-group {
+    display: flex;
+    align-items: center;
+}
+.checkbox-group input {
+    width: auto;
+    margin-right: 0.5rem;
+}
+.btn-submit {
+    background-color: #5B247A;
+    color: white;
+    padding: 0.8rem 2rem;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background-color 0.3s ease;
+}
+.btn-submit:hover {
+    background-color: #5B247A;
+}
+
+/* ============================
+   FOOTER
+============================ */
+.footer {
+    background-color: #1BCEDF;
+    color: white;
+    padding: 2rem 0;
+    text-align: center;
+}
+.footer-contenido {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+}
+.footer a {
+    color: #fff;
+    text-decoration: underline;
+}
+.footer a:hover {
+    color: #e0e0e0;
+}
+
+/* ============================
+   RESPONSIVE
+============================ */
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        text-align: center;
+    }
+    .menu {
+        margin-top: 1rem;
+    }
+    .s2-tarjetas {
+        grid-template-columns: 1fr;
+    }
+    .footer-contenido {
+        text-align: center;
+    }
+}
